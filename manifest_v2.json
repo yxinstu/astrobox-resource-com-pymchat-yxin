@@ -1,0 +1,71 @@
+{
+  "item": {
+    "id": "com.pymchat.yxin",
+    "restype": "quick_app",
+    "name": "Pymchat",
+    "description": "Pymchat 是一款面向 HarmonyOS 全智能 vela 蓝河·手表/手环的聊天应用，让你在手腕上查看和回复消息，与好友保持联系。\n注意：由于服务器并未部署在中国大陆 部分地区可能会出现无法连接的问题\n【日常聊天】\n支持好友私聊、群聊和公共聊天，收发文字与表情消息，查看未读状态，转发消息，并通过二维码分享好友或群聊邀请。\n【适合手表的界面】\n为圆形与方形屏幕分别安排内容区域，支持滑动浏览消息。按会话保留阅读位置，方便返回上次查看的位置。\n【管理本机缓存】\n查看消息与表情缓存占用，设置缓存数量，按会话选择清理消息，也可单独清理表情缓存。清理本机缓存不等于删除服务端账号或消息。\n【使用说明】\n使用聊天功能需要联网并登录账号。系统通知需要用户授权，显示与送达受设备能力、系统设置和网络状态影响。完整隐私政策可在应用内扫码查看。\n开发者：YXIN\n反馈与隐私联系邮箱：yxxinxi@outlook.com",
+    "preview": [
+      "media/1000016806.png",
+      "media/1000016781.png",
+      "media/1000016783.png"
+    ],
+    "icon": "media/1000016811.png",
+    "cover": "media/1000016852.jpg",
+    "author": [
+      {
+        "name": "QAQ",
+        "bindABAccount": true
+      }
+    ]
+  },
+  "links": [
+    {
+      "title": "网页端",
+      "url": "https://chat.yxinoo.cn",
+      "icon": "globe"
+    }
+  ],
+  "downloads": {
+    "xmrw6": {
+      "version": "0.6.13",
+      "file_name": "downloads/com.pymchat.yxin.release.0.6.13.bin",
+      "versionCode": 613
+    },
+    "xmws4xring": {
+      "version": "0.6.13",
+      "file_name": "downloads/com.pymchat.yxin.release.0.6.13.bin",
+      "versionCode": 613
+    },
+    "xmws3": {
+      "version": "0.6.13",
+      "file_name": "downloads/com.pymchat.yxin.release.0.6.13.bin",
+      "versionCode": 613
+    },
+    "xmws441": {
+      "version": "0.6.13",
+      "file_name": "downloads/com.pymchat.yxin.release.0.6.13.bin",
+      "versionCode": 613
+    },
+    "xmws4": {
+      "version": "0.6.13",
+      "file_name": "downloads/com.pymchat.yxin.release.0.6.13.bin",
+      "versionCode": 613
+    },
+    "xmb9p": {
+      "version": "0.6.13",
+      "file_name": "downloads/com.pymchat.yxin.release.0.6.13.bin",
+      "versionCode": 613
+    },
+    "xmrw5": {
+      "version": "0.6.13",
+      "file_name": "downloads/com.pymchat.yxin.release.0.6.13.bin",
+      "versionCode": 613
+    },
+    "xmrw5xring": {
+      "version": "0.6.13",
+      "file_name": "downloads/com.pymchat.yxin.release.0.6.13.bin",
+      "versionCode": 613
+    }
+  },
+  "ext": {}
+}
